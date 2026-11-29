@@ -1,3 +1,3 @@
 # Svyen
 
-I share my projects, tools, and experiments here.
+Cross-device tools, small utilities, and side projects.
