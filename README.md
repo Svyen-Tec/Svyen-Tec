@@ -1,3 +1,3 @@
-## Everyday tools for Windows and Android
+# Svyen
 
-Svyen builds software that helps your phone and PC work together.
+I share my projects, tools, and experiments here.
